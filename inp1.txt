@@ -1,0 +1,13 @@
+COPY     START   1000
+FIRST    LDA     ALPHA
+         ADD     ONE
+         STA     BETA
+LOOP     LDA     GAMMA
+         STA     DELTA
+         J       LOOP
+ALPHA    WORD    5
+ONE      WORD    1
+BETA     RESW    1
+GAMMA    BYTE    C'HELLO'
+DELTA    RESB    5
+           END     FIRST
